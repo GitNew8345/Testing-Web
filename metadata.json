@@ -1,0 +1,8 @@
+{
+  "name": "Test",
+  "description": "A high-end, responsive freelance developer portfolio landing page that also features a comprehensive Product Requirements Document (PRD) view, showcasing modern UI/UX and Gemini-powered assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
